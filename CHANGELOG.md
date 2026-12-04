@@ -8,6 +8,19 @@ advance in `0.0.1` steps in lockstep with the jspassgen suite.
 
 ## [0.0.25] - Unreleased
 
+### Added
+
+- `glama.json` at the root, in the shape shared by the portfolio's MCP
+  servers, so the Glama listing reads the maintainer, licence, runtime
+  and install command from the repository, and a Glama score badge as
+  the last badge in the README.
+
+### Changed
+
+- Development dependencies: `eslint-plugin-sonarjs` 4.2.3 and
+  `fast-check` 4.11.0. Workflow actions: `github/codeql-action` 4.39.5
+  and `ossf/scorecard-action` 2.6.0.
+
 ### Fixed
 
 - The release notes' checksums list `SHA256SUMS` itself, so every

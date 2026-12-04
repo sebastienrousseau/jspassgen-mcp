@@ -1,0 +1,31 @@
+{
+  "$schema": "https://glama.ai/api/mcp/v1/schemas/glama.json",
+  "maintainers": ["sebastienrousseau"],
+  "title": "jspassgen-mcp: local password generation over MCP stdio",
+  "display_name": "jspassgen MCP",
+  "description": "Local stdio Model Context Protocol server that lets an AI assistant generate passwords with @sebastienrousseau/jspassgen on the user's machine, from the Node.js crypto CSPRNG. Exposes 1 tool, generate_password, which returns the password with its length, entropy estimate in bits and security level. stdio only, no network access, no telemetry; the secret goes to the local client only and is never logged. Released in lockstep with the jspassgen suite.",
+  "version": "0.0.24",
+  "repository": "https://github.com/sebastienrousseau/jspassgen-mcp",
+  "homepage": "https://github.com/sebastienrousseau/jspassgen-mcp",
+  "license": "Apache-2.0 OR MIT",
+  "language": "JavaScript",
+  "runtime": "node",
+  "categories": ["security", "developer-tools"],
+  "tags": [
+    "password",
+    "password-generator",
+    "entropy",
+    "csprng",
+    "jspassgen",
+    "local-first",
+    "stdio"
+  ],
+  "mcpServers": {
+    "jspassgen": {
+      "command": "jspassgen-mcp"
+    }
+  },
+  "installation": {
+    "npm": "npm install -g @sebastienrousseau/jspassgen-mcp"
+  }
+}
