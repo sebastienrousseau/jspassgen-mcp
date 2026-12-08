@@ -8,10 +8,18 @@ advance in `0.0.1` steps in lockstep with the jspassgen suite.
 
 ## [0.0.26] - Unreleased
 
-The jspassgen suite's fifth lockstep version, in development. Nothing
-has changed yet beyond the version: the server and its tool still run
-on `@sebastienrousseau/jspassgen` 0.0.25, pinned exactly, and the pin
-moves to 0.0.26 when the core publishes it.
+The jspassgen suite's fifth lockstep version, in development. The
+server and its tool are unchanged and still run on
+`@sebastienrousseau/jspassgen` 0.0.25, pinned exactly; the pin moves to
+0.0.26 when the core publishes it.
+
+### Changed
+
+- The development toolchain in `mise.toml` is pinned to Node.js 24.23.0
+  instead of "24". Its bundled npm 11.21.3 honours `min-release-age`,
+  the 7-day age gate on installs; "24" resolved locally to Node.js
+  24.14.0, whose npm 11.9.0 ignores it. CI still tests Node.js 22
+  and 24.
 
 ## [0.0.25] - 2026-12-08
 

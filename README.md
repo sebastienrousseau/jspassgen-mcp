@@ -252,7 +252,7 @@ only option.
 ## Development
 
 ```bash
-mise install     # Node.js 24 (mise.toml)
+mise install     # Node.js 24.23.0 (mise.toml)
 make install     # npm ci
 make check       # ESLint, Prettier, Halstead, tests at 100% coverage, the example, the README check
 make audit       # npm audit
