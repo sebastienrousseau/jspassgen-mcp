@@ -28,6 +28,16 @@ advance in `0.0.1` steps in lockstep with the jspassgen suite.
   asset attached to a release has its SHA-256 in the notes. The 0.0.23
   and 0.0.24 notes omitted it; the 0.0.24 notes were corrected.
 
+### Security
+
+- npm overrides raise `minimatch` to ^11.0.10 and `glob` to ^14.0.6
+  and add `cross-spawn` ^7.1.2, the floors jspassgen 0.0.25 sets. The
+  lockfile moves off minimatch 11.0.9 (GHSA-3924-r96c-gp9w) and
+  cross-spawn 7.0.6 (GHSA-ghv9-86vm-4v8m, GHSA-m6qr-m48x-3xhh,
+  GHSA-w3gc-668g-rf8f, Windows only) to 11.0.10 and 7.1.2, and no
+  glob release affected by GHSA-qxr8-q827-836c (up to 14.0.5) can
+  resolve. `npm audit` reports no vulnerability.
+
 ## [0.0.24] - 2026-11-21
 
 ### Added
