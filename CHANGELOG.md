@@ -8,11 +8,42 @@ advance in `0.0.1` steps in lockstep with the jspassgen suite.
 
 ## [0.0.25] - Unreleased
 
+The jspassgen suite's fourth lockstep version. The server and its tool
+are unchanged; they now run on `@sebastienrousseau/jspassgen` 0.0.25.
+
+### Added
+
+- `glama.json` at the root, in the shape shared by the portfolio's MCP
+  servers, so the Glama listing reads the maintainer, licence, runtime
+  and install command from the repository, and a Glama score badge as
+  the last badge in the README.
+
+### Changed
+
+- Requires `@sebastienrousseau/jspassgen` 0.0.25, pinned exactly, the
+  suite's fourth lockstep release.
+- Development dependencies: `eslint` 10.16.0, `eslint-plugin-sonarjs`
+  4.2.3, `fast-check` 4.11.0 and `globals` 17.15.0. Workflow actions:
+  `actions/setup-node` 7.2.0, `github/codeql-action` 4.39.5 and
+  `ossf/scorecard-action` 2.6.0. The sonarjs update brings in one new
+  development package, aria-query 5.3.2, approved by the maintainer
+  and recorded in `docs/DEPENDENCIES.md`.
+
 ### Fixed
 
 - The release notes' checksums list `SHA256SUMS` itself, so every
   asset attached to a release has its SHA-256 in the notes. The 0.0.23
   and 0.0.24 notes omitted it; the 0.0.24 notes were corrected.
+
+### Security
+
+- npm overrides raise `minimatch` to ^11.0.10 and `glob` to ^14.0.6
+  and add `cross-spawn` ^7.1.2, the floors jspassgen 0.0.25 sets. The
+  lockfile moves off minimatch 11.0.9 (GHSA-3924-r96c-gp9w) and
+  cross-spawn 7.0.6 (GHSA-ghv9-86vm-4v8m, GHSA-m6qr-m48x-3xhh,
+  GHSA-w3gc-668g-rf8f, Windows only) to 11.0.10 and 7.1.2, and no
+  glob release affected by GHSA-qxr8-q827-836c (up to 14.0.5) can
+  resolve. `npm audit` reports no vulnerability.
 
 ## [0.0.24] - 2026-11-21
 

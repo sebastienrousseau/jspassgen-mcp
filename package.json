@@ -1,6 +1,6 @@
 {
   "name": "@sebastienrousseau/jspassgen-mcp",
-  "version": "0.0.24",
+  "version": "0.0.25",
   "description": "Local stdio Model Context Protocol server that generates passwords with @sebastienrousseau/jspassgen. Secrets go to the local client only and are never logged.",
   "author": "Sebastien Rousseau <sebastienrousseau@users.noreply.github.com>",
   "license": "Apache-2.0 OR MIT",
@@ -33,23 +33,24 @@
   },
   "dependencies": {
     "@modelcontextprotocol/sdk": "1.32.2",
-    "@sebastienrousseau/jspassgen": "0.0.24",
+    "@sebastienrousseau/jspassgen": "0.0.25",
     "zod": "4.6.7"
   },
   "devDependencies": {
     "@eslint/js": "10.0.1",
     "c8": "12.0.0",
-    "eslint": "10.15.0",
-    "eslint-plugin-sonarjs": "4.2.2",
+    "eslint": "10.16.0",
+    "eslint-plugin-sonarjs": "4.2.3",
     "espree": "11.2.0",
-    "fast-check": "4.10.2",
-    "globals": "17.14.0",
+    "fast-check": "4.11.0",
+    "globals": "17.15.0",
     "mocha": "12.0.3",
     "prettier": "3.10.1"
   },
   "overrides": {
-    "glob": "^14.0.2",
-    "minimatch": "^11.0.1"
+    "cross-spawn": "^7.1.2",
+    "glob": "^14.0.6",
+    "minimatch": "^11.0.10"
   },
   "c8": {
     "all": true,

@@ -17,6 +17,7 @@
   <a href="https://scorecard.dev/viewer/?uri=github.com/sebastienrousseau/jspassgen-mcp"><img src="https://img.shields.io/ossf-scorecard/github.com/sebastienrousseau/jspassgen-mcp?style=for-the-badge&label=OpenSSF%20Scorecard&logo=openssf" alt="OpenSSF Scorecard" height="28" /></a>
   <a href="LICENSE-APACHE"><img src="https://img.shields.io/badge/license-Apache--2.0%20OR%20MIT-blue.svg?style=for-the-badge" alt="License: Apache-2.0 OR MIT" height="28" /></a>
   <a href="#requirements"><img src="https://img.shields.io/badge/Node.js-22%2B-93450a.svg?style=for-the-badge&logo=node.js" alt="Node.js 22 or newer" height="28" /></a>
+  <a href="https://glama.ai/mcp/servers/sebastienrousseau/jspassgen-mcp"><img src="https://glama.ai/mcp/servers/sebastienrousseau/jspassgen-mcp/badges/score.svg" alt="Glama MCP server score" height="28" /></a>
 </p>
 
 <p align="center">
@@ -145,7 +146,7 @@ conformance kit as its generators land.
 | [`jspassgen-sdk-cpp`](https://github.com/sebastienrousseau/jspassgen-sdk-cpp) | Native C++17 port on the OS CSPRNG | C++ programs |
 | [`jspassgen.github.io`](https://github.com/sebastienrousseau/jspassgen.github.io) | Source of [jspassgen.com](https://jspassgen.com) | Evaluating the suite |
 
-Every member ships at 0.0.24, the suite's third lockstep release: the
+Every member ships at 0.0.25, the suite's fourth lockstep release: the
 core, CLI, MCP and LSP servers on npm, the Python, Rust, Java and .NET
 SDKs on PyPI, crates.io, Maven Central and NuGet, and the C++ SDK and
 the site as GitHub releases. The table gives each member's purpose, and
@@ -199,7 +200,7 @@ stdio.
 - The output is the password as text, and structured content with
   `password`, `length`, `entropyBits` and `securityLevel` as jspassgen
   computes them.
-- Every password comes from `@sebastienrousseau/jspassgen` 0.0.24 (pinned
+- Every password comes from `@sebastienrousseau/jspassgen` 0.0.25 (pinned
   exactly in `package.json`), type `strong`, drawn from Node.js `crypto`.
   The server has no generation logic of its own.
 - Invalid input is refused, not corrected: a non-integer, a string,
