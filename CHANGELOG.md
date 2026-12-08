@@ -8,6 +8,9 @@ advance in `0.0.1` steps in lockstep with the jspassgen suite.
 
 ## [0.0.25] - Unreleased
 
+The jspassgen suite's fourth lockstep version. The server and its tool
+are unchanged; they now run on `@sebastienrousseau/jspassgen` 0.0.25.
+
 ### Added
 
 - `glama.json` at the root, in the shape shared by the portfolio's MCP
@@ -17,6 +20,8 @@ advance in `0.0.1` steps in lockstep with the jspassgen suite.
 
 ### Changed
 
+- Requires `@sebastienrousseau/jspassgen` 0.0.25, pinned exactly, the
+  suite's fourth lockstep release.
 - Development dependencies: `eslint` 10.16.0, `eslint-plugin-sonarjs`
   4.2.3, `fast-check` 4.11.0 and `globals` 17.15.0. Workflow actions:
   `actions/setup-node` 7.2.0, `github/codeql-action` 4.39.5 and
