@@ -25,7 +25,9 @@ are unchanged; they now run on `@sebastienrousseau/jspassgen` 0.0.25.
 - Development dependencies: `eslint` 10.16.0, `eslint-plugin-sonarjs`
   4.2.3, `fast-check` 4.11.0 and `globals` 17.15.0. Workflow actions:
   `actions/setup-node` 7.2.0, `github/codeql-action` 4.39.5 and
-  `ossf/scorecard-action` 2.6.0.
+  `ossf/scorecard-action` 2.6.0. The sonarjs update brings in one new
+  development package, aria-query 5.3.2, approved by the maintainer
+  and recorded in `docs/DEPENDENCIES.md`.
 
 ### Fixed
 
