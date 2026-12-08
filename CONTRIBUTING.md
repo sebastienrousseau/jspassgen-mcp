@@ -24,7 +24,9 @@ make audit            # npm audit
 [VHS](https://github.com/charmbracelet/vhs) (it needs `vhs`, `ttyd` and
 `ffmpeg`). It runs `examples/generate-password.mjs`, so it shows real
 output. Re-render the GIF in the same change as anything that alters
-what it shows.
+what it shows. The README serves the GIF from cloudcdn.pro, so the
+maintainer publishes the new render there at release (the release
+model in [DEVELOPMENT.md](DEVELOPMENT.md#release-model)).
 
 ## Rules
 

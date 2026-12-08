@@ -21,7 +21,7 @@
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/sebastienrousseau/jspassgen-mcp/main/.github/demo.gif" alt="The example client starts jspassgen-mcp over stdio, lists its one tool, generate_password, gets a 24-character password with its entropy, then has a 2000-character request refused because the limit is 1024" width="100%" />
+  <img src="https://cloudcdn.pro/jspassgen-mcp/v1/images/demo.gif" alt="The example client starts jspassgen-mcp over stdio, lists its one tool, generate_password, gets a 24-character password with its entropy, then has a 2000-character request refused because the limit is 1024" width="100%" />
 </p>
 
 ---
