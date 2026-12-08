@@ -17,9 +17,10 @@ advance in `0.0.1` steps in lockstep with the jspassgen suite.
 
 ### Changed
 
-- Development dependencies: `eslint-plugin-sonarjs` 4.2.3 and
-  `fast-check` 4.11.0. Workflow actions: `actions/setup-node` 7.2.0,
-  `github/codeql-action` 4.39.5 and `ossf/scorecard-action` 2.6.0.
+- Development dependencies: `eslint` 10.16.0, `eslint-plugin-sonarjs`
+  4.2.3, `fast-check` 4.11.0 and `globals` 17.15.0. Workflow actions:
+  `actions/setup-node` 7.2.0, `github/codeql-action` 4.39.5 and
+  `ossf/scorecard-action` 2.6.0.
 
 ### Fixed
 
