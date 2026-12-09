@@ -69,15 +69,17 @@ there is no offender: any function over a ceiling fails the gate.
 first release is the suite's first lockstep version, 0.0.22.
 
 1. On `feat/v<version>`: move the version in `package.json` and its
-   restatements, and date the `CHANGELOG.md` heading. Merge the release
-   pull request into `main` once CI is green.
-2. After `make demo` has re-rendered `.github/demo.gif` (CONTRIBUTING.md
-   says when), publish it to cloudcdn.pro as
-   `clients/jspassgen-mcp/v1/images/demo.gif`, a change in the
-   cloudcdn.pro repository. The README shows the demo from
-   `https://cloudcdn.pro/jspassgen-mcp/v1/images/demo.gif`, because every
-   image is served from cloudcdn.pro; `.github/demo.gif` stays its
-   source here.
+   restatements, and date the `CHANGELOG.md` heading.
+2. Only when `make demo` has re-rendered `.github/demo.gif` in this
+   version (CONTRIBUTING.md says when): publish it to cloudcdn.pro as
+   `clients/jspassgen-mcp/v1/images/demo-<version>.gif`, a change in the
+   cloudcdn.pro repository, and point the README demo at
+   `https://cloudcdn.pro/jspassgen-mcp/v1/images/demo-<version>.gif` on
+   the same branch. Otherwise the README keeps the name it has. A
+   published file is never replaced: cloudcdn.pro serves it with a
+   one-year immutable cache, so each render gets a new name.
+   `.github/demo.gif` stays its source here. Merge the release pull
+   request into `main` once CI is green.
 3. Tag `main` with a signed annotated tag, check it with
    `git verify-tag v<version>` (`KEYS.asc`), and push it:
    `git tag -s v<version> -m "jspassgen-mcp v<version>"`.

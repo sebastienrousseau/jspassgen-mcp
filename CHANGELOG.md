@@ -20,13 +20,17 @@ server and its tool are unchanged and still run on
   the 7-day age gate on installs; "24" resolved locally to Node.js
   24.14.0, whose npm 11.9.0 ignores it. CI still tests Node.js 22
   and 24.
-- The README demo is served from cloudcdn.pro,
-  `https://cloudcdn.pro/jspassgen-mcp/v1/images/demo.gif`, instead of
+- The README demo and logo are served from cloudcdn.pro instead of
   raw.githubusercontent.com, because every image of the project is
-  served from cloudcdn.pro. `scripts/readme-check.sh` requires that URL.
+  served from cloudcdn.pro: the demo from
+  `https://cloudcdn.pro/jspassgen-mcp/v1/images/demo-0.0.26.gif` and the
+  logo from `https://cloudcdn.pro/jspassgen/v1/logos/jspassgen.svg`.
+  The demo's file name carries the version it was published at, because
+  cloudcdn.pro caches images for a year as immutable and a published
+  file never changes; `scripts/readme-check.sh` requires that form.
   `.github/demo.gif` stays the source `make demo` renders, and the
-  release model in `DEVELOPMENT.md` adds the step that publishes it to
-  cloudcdn.pro.
+  release model in `DEVELOPMENT.md` adds the step that publishes each
+  new render under a new name.
 
 ## [0.0.25] - 2026-12-08
 
