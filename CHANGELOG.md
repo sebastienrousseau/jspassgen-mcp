@@ -6,12 +6,10 @@ All notable changes to this project are recorded here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and versions
 advance in `0.0.1` steps in lockstep with the jspassgen suite.
 
-## [0.0.26] - Unreleased
+## [0.0.26] - 2026-12-10
 
-The jspassgen suite's fifth lockstep version, in development. The
-server and its tool are unchanged and still run on
-`@sebastienrousseau/jspassgen` 0.0.25, pinned exactly; the pin moves to
-0.0.26 when the core publishes it.
+The jspassgen suite's fifth lockstep version. The server and its tool
+are unchanged.
 
 ### Added
 
