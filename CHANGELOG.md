@@ -21,6 +21,10 @@ server and its tool are unchanged and still run on
 
 ### Changed
 
+- Dependabot waits 7 days after a release before it proposes an update
+  (`cooldown` `default-days: 7` on every ecosystem in
+  `.github/dependabot.yml`), the minimum release age applied to every
+  dependency. Security updates are not delayed.
 - The development toolchain in `mise.toml` is pinned to Node.js 24.23.0
   instead of "24". Its bundled npm 11.21.3 honours `min-release-age`,
   the 7-day age gate on installs; "24" resolved locally to Node.js
