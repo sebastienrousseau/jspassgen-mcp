@@ -48,9 +48,12 @@ jobs:
         with:
           persist-credentials: false
           fetch-depth: 0
+      # package-manager-cache is off so this tag-triggered job never
+      # restores an npm cache another run wrote (cache poisoning).
       - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: "24"
+          package-manager-cache: false
       - name: Check the tag against package.json
         id: tag
         env:

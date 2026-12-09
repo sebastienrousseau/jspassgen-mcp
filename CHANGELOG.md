@@ -32,6 +32,14 @@ server and its tool are unchanged and still run on
   release model in `DEVELOPMENT.md` adds the step that publishes each
   new render under a new name.
 
+### Security
+
+- The release workflow's check job no longer uses the npm cache: its
+  `actions/setup-node` step sets `package-manager-cache: false`, as the
+  publish job already did, so a tag-triggered release cannot restore an
+  npm cache another run wrote. zizmor 1.33.1 reported it as
+  `cache-poisoning` (high); it now reports no findings.
+
 ## [0.0.25] - 2026-12-08
 
 The jspassgen suite's fourth lockstep version. The server and its tool
