@@ -13,6 +13,12 @@ server and its tool are unchanged and still run on
 `@sebastienrousseau/jspassgen` 0.0.25, pinned exactly; the pin moves to
 0.0.26 when the core publishes it.
 
+### Added
+
+- The README's Security section links the project's [OpenSSF Best
+  Practices entry](https://www.bestpractices.dev/projects/17851), which
+  reached the passing level on 2026-12-09.
+
 ### Changed
 
 - The development toolchain in `mise.toml` is pinned to Node.js 24.23.0

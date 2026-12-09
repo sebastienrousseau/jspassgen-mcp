@@ -284,6 +284,9 @@ runtime ones pinned exactly. npm audit, CodeQL, OpenSSF Scorecard and
 Dependabot run on the repository, and every workflow action is pinned by
 commit SHA.
 
+The project holds the
+[OpenSSF Best Practices passing badge](https://www.bestpractices.dev/projects/17851).
+
 ---
 
 ## Documentation
