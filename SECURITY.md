@@ -6,12 +6,13 @@
 
 This package follows the
 [jspassgen](https://github.com/sebastienrousseau/jspassgen) suite cadence.
-The latest release is `0.0.25`, its fourth. While pre-`1.0`, the latest
+The latest release is `0.0.26`, its fifth. While pre-`1.0`, the latest
 released `0.0.x` receives security fixes; older ones do not.
 
 | Version | Status | Receives security fixes? |
 | :--- | :--- | :--- |
-| `0.0.25` | Latest release | Yes |
+| `0.0.26` | Latest release | Yes |
+| `0.0.25` | Superseded | No |
 | `0.0.24` | Superseded | No |
 | `0.0.23` | Superseded | No |
 | `0.0.22` | Superseded | No |

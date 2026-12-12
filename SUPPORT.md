@@ -10,13 +10,14 @@
 
 ## Supported versions
 
-The latest release is `0.0.25`, the fourth jspassgen suite release.
+The latest release is `0.0.26`, the fifth jspassgen suite release.
 While pre-`1.0`, the latest released `0.0.x` is supported; older ones
 are not.
 
 | Version | Status | Supported |
 | :--- | :--- | :--- |
-| `0.0.25` | Latest release | Yes |
+| `0.0.26` | Latest release | Yes |
+| `0.0.25` | Superseded | No |
 | `0.0.24` | Superseded | No |
 | `0.0.23` | Superseded | No |
 | `0.0.22` | Superseded | No |

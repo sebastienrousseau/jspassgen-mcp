@@ -6,6 +6,48 @@ All notable changes to this project are recorded here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and versions
 advance in `0.0.1` steps in lockstep with the jspassgen suite.
 
+## [0.0.26] - 2026-12-10
+
+The jspassgen suite's fifth lockstep version. The server and its tool
+are unchanged.
+
+### Added
+
+- The README's Security section links the project's [OpenSSF Best
+  Practices entry](https://www.bestpractices.dev/projects/17851), which
+  reached the passing level on 2026-12-09.
+
+### Changed
+
+- Dependabot waits 7 days after a release before it proposes an update
+  (`cooldown` `default-days: 7` on every ecosystem in
+  `.github/dependabot.yml`), the minimum release age applied to every
+  dependency. Security updates are not delayed.
+- The development toolchain in `mise.toml` is pinned to Node.js 24.23.0
+  instead of "24". Its bundled npm 11.21.3 honours `min-release-age`,
+  the 7-day age gate on installs; "24" resolved locally to Node.js
+  24.14.0, whose npm 11.9.0 ignores it. CI still tests Node.js 22
+  and 24.
+- The README demo and logo are served from cloudcdn.pro instead of
+  raw.githubusercontent.com, because every image of the project is
+  served from cloudcdn.pro: the demo from
+  `https://cloudcdn.pro/jspassgen-mcp/v1/images/demo-0.0.26.gif` and the
+  logo from `https://cloudcdn.pro/jspassgen/v1/logos/jspassgen.svg`.
+  The demo's file name carries the version it was published at, because
+  cloudcdn.pro caches images for a year as immutable and a published
+  file never changes; `scripts/readme-check.sh` requires that form.
+  `.github/demo.gif` stays the source `make demo` renders, and the
+  release model in `DEVELOPMENT.md` adds the step that publishes each
+  new render under a new name.
+
+### Security
+
+- The release workflow's check job no longer uses the npm cache: its
+  `actions/setup-node` step sets `package-manager-cache: false`, as the
+  publish job already did, so a tag-triggered release cannot restore an
+  npm cache another run wrote. zizmor 1.33.1 reported it as
+  `cache-poisoning` (high); it now reports no findings.
+
 ## [0.0.25] - 2026-12-08
 
 The jspassgen suite's fourth lockstep version. The server and its tool

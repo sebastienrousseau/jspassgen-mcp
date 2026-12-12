@@ -5,7 +5,7 @@
 ## Setup
 
 ```sh
-mise install          # Node.js 24 (mise.toml); the floor is 22
+mise install          # Node.js 24.23.0 (mise.toml); the floor is 22
 make install          # npm ci: the locked dependencies
 ```
 
@@ -69,21 +69,30 @@ there is no offender: any function over a ceiling fails the gate.
 first release is the suite's first lockstep version, 0.0.22.
 
 1. On `feat/v<version>`: move the version in `package.json` and its
-   restatements, and date the `CHANGELOG.md` heading. Merge the release
-   pull request into `main` once CI is green.
-2. Tag `main` with a signed annotated tag, check it with
+   restatements, and date the `CHANGELOG.md` heading.
+2. Only when `make demo` has re-rendered `.github/demo.gif` in this
+   version (CONTRIBUTING.md says when): publish it to cloudcdn.pro as
+   `clients/jspassgen-mcp/v1/images/demo-<version>.gif`, a change in the
+   cloudcdn.pro repository, and point the README demo at
+   `https://cloudcdn.pro/jspassgen-mcp/v1/images/demo-<version>.gif` on
+   the same branch. Otherwise the README keeps the name it has. A
+   published file is never replaced: cloudcdn.pro serves it with a
+   one-year immutable cache, so each render gets a new name.
+   `.github/demo.gif` stays its source here. Merge the release pull
+   request into `main` once CI is green.
+3. Tag `main` with a signed annotated tag, check it with
    `git verify-tag v<version>` (`KEYS.asc`), and push it:
    `git tag -s v<version> -m "jspassgen-mcp v<version>"`.
-3. The `check` job refuses a tag that is not annotated, not signed, not
+4. The `check` job refuses a tag that is not annotated, not signed, not
    on the checked-out commit, or whose message or version does not match
    `package.json`. It runs `make check` and `make audit`, packs the
    tarball with `npm pack`, and writes `SHA256SUMS`. CI cannot verify the
-   signature itself; step 2 does.
-4. The `publish-npm` job waits for a maintainer to approve the `npm`
+   signature itself; step 3 does.
+5. The `publish-npm` job waits for a maintainer to approve the `npm`
    environment, then publishes that tarball to npmjs with provenance
    through npm trusted publishing; no npm token is stored. A version
    already on npmjs is skipped.
-5. The `github-release` job drafts the GitHub release
+6. The `github-release` job drafts the GitHub release
    `jspassgen-mcp <version>` with the tarball and `SHA256SUMS`. The maintainer
    writes the Highlights and publishes the draft.
 

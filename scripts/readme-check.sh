@@ -5,10 +5,14 @@
 # centred plain-text h1, the template's 17 second-level headings (plus an optional "Development version" after Contents) in its
 # order (with "The jspassgen ecosystem" and "When not to use
 # jspassgen"), no unresolved {{UPPER_SNAKE_CASE}} variable outside code,
-# and the demo block (an absolute URL to .github/demo.gif, as the
-# template requires for registries) between the badge row and the
-# Contents. A missing .github/demo.gif is reported, not failed, until
-# `make demo` has rendered it (it needs vhs).
+# and the demo block between the badge row and the Contents. The demo
+# is an absolute URL, which registries need, on cloudcdn.pro, which
+# serves every image, with the version it was published at in its name:
+# https://cloudcdn.pro/<h1 name>/v1/images/demo-<x.y.z>.gif. cloudcdn.pro
+# caches it for a year as immutable, so a published file never changes.
+# .github/demo.gif is its source: `make demo` renders it and the release
+# publishes it under a new name. A missing .github/demo.gif is reported,
+# not failed, until `make demo` has rendered it (it needs vhs).
 #
 # Usage: scripts/readme-check.sh [README.md]
 set -euo pipefail
@@ -57,7 +61,7 @@ tokens=$(printf '%s\n' "$outside_code" | sed "s/${bt}[^${bt}]*${bt}//g" |
   grep -oE '\{\{ *[A-Z][A-Z0-9_]* *\}\}' || true)
 [ -z "$tokens" ] || { echo "readme-check: unresolved template variables: $tokens" >&2; exit 1; }
 
-demo='^  <img src="https://raw\.githubusercontent\.com/[^"]*/\.github/demo\.gif" alt="[^"][^"]*" width="100%" />$'
+demo='^  <img src="https://cloudcdn\.pro/'"$title"'/v1/images/demo-[0-9]+\.[0-9]+\.[0-9]+\.gif" alt="[^"][^"]*" width="100%" />$'
 demo_line=$(grep -nE "$demo" "$readme" | head -1 | cut -d: -f1 || true)
 last_badge=$(grep -n '<img src="https://img.shields.io/' "$readme" | tail -1 | cut -d: -f1 || true)
 contents=$(grep -n '^## Contents$' "$readme" | head -1 | cut -d: -f1 || true)

@@ -1,7 +1,7 @@
 <!-- SPDX-License-Identifier: Apache-2.0 OR MIT -->
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/sebastienrousseau/jspassgen/main/.github/assets/logo.svg" alt="jspassgen logo" width="128" />
+  <img src="https://cloudcdn.pro/jspassgen/v1/logos/jspassgen.svg" alt="jspassgen logo" width="128" />
 </p>
 
 <h1 align="center">jspassgen-mcp</h1>
@@ -21,7 +21,7 @@
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/sebastienrousseau/jspassgen-mcp/main/.github/demo.gif" alt="The example client starts jspassgen-mcp over stdio, lists its one tool, generate_password, gets a 24-character password with its entropy, then has a 2000-character request refused because the limit is 1024" width="100%" />
+  <img src="https://cloudcdn.pro/jspassgen-mcp/v1/images/demo-0.0.26.gif" alt="The example client starts jspassgen-mcp over stdio, lists its one tool, generate_password, gets a 24-character password with its entropy, then has a 2000-character request refused because the limit is 1024" width="100%" />
 </p>
 
 ---
@@ -146,7 +146,7 @@ conformance kit as its generators land.
 | [`jspassgen-sdk-cpp`](https://github.com/sebastienrousseau/jspassgen-sdk-cpp) | Native C++17 port on the OS CSPRNG | C++ programs |
 | [`jspassgen.github.io`](https://github.com/sebastienrousseau/jspassgen.github.io) | Source of [jspassgen.com](https://jspassgen.com) | Evaluating the suite |
 
-Every member ships at 0.0.25, the suite's fourth lockstep release: the
+Every member ships at 0.0.26, the suite's fifth lockstep release: the
 core, CLI, MCP and LSP servers on npm, the Python, Rust, Java and .NET
 SDKs on PyPI, crates.io, Maven Central and NuGet, and the C++ SDK and
 the site as GitHub releases. The table gives each member's purpose, and
@@ -252,7 +252,7 @@ only option.
 ## Development
 
 ```bash
-mise install     # Node.js 24 (mise.toml)
+mise install     # Node.js 24.23.0 (mise.toml)
 make install     # npm ci
 make check       # ESLint, Prettier, Halstead, tests at 100% coverage, the example, the README check
 make audit       # npm audit
@@ -283,6 +283,9 @@ none of its own. Dependencies are locked in `package-lock.json`, with the
 runtime ones pinned exactly. npm audit, CodeQL, OpenSSF Scorecard and
 Dependabot run on the repository, and every workflow action is pinned by
 commit SHA.
+
+The project holds the
+[OpenSSF Best Practices passing badge](https://www.bestpractices.dev/projects/17851).
 
 ---
 

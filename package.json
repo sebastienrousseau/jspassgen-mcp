@@ -1,6 +1,6 @@
 {
   "name": "@sebastienrousseau/jspassgen-mcp",
-  "version": "0.0.25",
+  "version": "0.0.26",
   "description": "Local stdio Model Context Protocol server that generates passwords with @sebastienrousseau/jspassgen. Secrets go to the local client only and are never logged.",
   "author": "Sebastien Rousseau <sebastienrousseau@users.noreply.github.com>",
   "license": "Apache-2.0 OR MIT",
@@ -45,7 +45,7 @@
     "fast-check": "4.11.0",
     "globals": "17.15.0",
     "mocha": "12.0.3",
-    "prettier": "3.10.1"
+    "prettier": "3.10.2"
   },
   "overrides": {
     "cross-spawn": "^7.1.2",
