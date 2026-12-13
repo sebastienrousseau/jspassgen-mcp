@@ -8,6 +8,10 @@ advance in `0.0.1` steps in lockstep with the jspassgen suite.
 
 ## [0.0.27] - 2026-12-13
 
+### Changed
+
+- Requires `@sebastienrousseau/jspassgen` 0.0.26, pinned exactly.
+
 ### Fixed
 
 - Align `README.md` ecosystem publication claims and `@sebastienrousseau/jspassgen` dependency documentation with live npm registry state, and advance package metadata (`package.json`, `CITATION.cff`, `SECURITY.md`, and `SUPPORT.md`) to `0.0.27`.
