@@ -17,7 +17,7 @@ are not.
 | Version | Status | Supported |
 | :--- | :--- | :--- |
 | `0.0.27` | Latest release | Yes |
-| `0.0.26` | Superseded | No  |
+| `0.0.26` | Superseded | No |
 | `0.0.25` | Superseded | No |
 | `0.0.24` | Superseded | No |
 | `0.0.23` | Superseded | No |
