@@ -146,10 +146,11 @@ conformance kit as its generators land.
 | [`jspassgen-sdk-cpp`](https://github.com/sebastienrousseau/jspassgen-sdk-cpp) | Native C++17 port on the OS CSPRNG | C++ programs |
 | [`jspassgen.github.io`](https://github.com/sebastienrousseau/jspassgen.github.io) | Source of [jspassgen.com](https://jspassgen.com) | Evaluating the suite |
 
-Every member ships at 0.0.26, the suite's fifth lockstep release: the
-core, CLI, MCP and LSP servers on npm, the Python, Rust, Java and .NET
-SDKs on PyPI, crates.io, Maven Central and NuGet, and the C++ SDK and
-the site as GitHub releases. The table gives each member's purpose, and
+Every member has published lockstep releases from 0.0.22 through 0.0.25
+across npm (core, CLI, MCP and LSP servers), PyPI, crates.io, Maven
+Central, NuGet, GitHub Releases (C++ SDK), and jspassgen.com; 0.0.26
+awaits GitHub `npm` environment deployment approval, and 0.0.27 prepares
+the next lockstep iteration. The table gives each member's purpose, and
 each README's Capabilities at a glance says what works today.
 
 ---
