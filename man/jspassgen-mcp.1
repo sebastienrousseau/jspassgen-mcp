@@ -1,0 +1,73 @@
+.\" SPDX-License-Identifier: Apache-2.0 OR MIT
+.\"
+.\" Written by hand. test/man.test.js compares the options here with what
+.\" --help prints, and the version with package.json.
+.TH JSPASSGEN\-MCP 1 2026-12-31 "jspassgen-mcp 0.0.28" "User Commands"
+.SH NAME
+jspassgen\-mcp \- MCP server that generates passwords on this machine
+.SH SYNOPSIS
+.B jspassgen\-mcp
+.RI [ options ]
+.SH DESCRIPTION
+.B jspassgen\-mcp
+is a server for the model context protocol (MCP).
+An MCP client starts it and speaks to it over the standard input and output.
+Run by hand in a terminal, it waits for a client and seems to do nothing.
+.PP
+It has one tool,
+.BR generate_password .
+Its only argument is
+.IR length ,
+a whole number from 1 to 1024; without it, the password has 16 characters.
+The answer holds the password, its length, an estimate of its entropy in bits
+and a rating of that estimate.
+.PP
+The random numbers come from the cryptographic generator of Node.js.
+The server makes no network call, reads no configuration file, and writes no
+file and no log.
+The client receives the password, and may keep it in its history or show it to
+a model.
+.PP
+The server does not refuse arguments that it does not know.
+.SH OPTIONS
+.TP
+.BR \-V ", " \-\-version
+Print the version and end.
+.TP
+.BR \-h ", " \-\-help
+Print a short help text and end.
+.SH EXIT STATUS
+.TP
+.B 0
+The client closed the standard input, or the help or the version was printed.
+.SH EXAMPLES
+Print the version:
+.PP
+.RS 4
+.EX
+jspassgen\-mcp \-\-version
+.EE
+.RE
+.PP
+Let an MCP client start the server, with this entry in its configuration:
+.PP
+.RS 4
+.EX
+{
+  "mcpServers": {
+    "jspassgen": {
+      "command": "jspassgen\-mcp"
+    }
+  }
+}
+.EE
+.RE
+.SH REPORTING BUGS
+Report bugs at
+.IR https://github.com/sebastienrousseau/jspassgen\-mcp/issues .
+.PP
+Report a security problem as SECURITY.md in the same repository says, not in a
+public issue.
+.SH SEE ALSO
+.BR jspassgen (1),
+.BR jspassgen\-lsp (1)

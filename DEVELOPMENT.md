@@ -17,10 +17,12 @@ saves exact versions and enforces `engines`.
 | Path | What it holds |
 | :--- | :--- |
 | `bin/jspassgen-mcp.js` | The executable: connects the server to stdio |
+| `src/cli.js` | `--help` and `--version` |
 | `src/server.js` | `createServer()`: an `McpServer` with every tool registered |
 | `src/tools/generate-password.js` | The `generate_password` schema and handler, calling jspassgen's core service |
 | `src/index.js` | The public exports |
 | `test/` | mocha suites over an in-memory transport (`server.test.js`), fast-check property tests of the tool (`tools.property.test.js`), and over real stdio (`stdio.test.js`) |
+| `man/jspassgen-mcp.1` | The manual page, written by hand; `test/man.test.js` compares it with `--help` |
 | `examples/` | Runnable MCP clients; CI runs each one |
 | `scripts/halstead.mjs` | The Halstead difficulty gate |
 | `scripts/readme-check.sh` | The README template check |
@@ -42,6 +44,7 @@ not its CLI, so nothing else runs.
 | `ci.yml` lint | ESLint (cyclomatic, cognitive, lines), Prettier, Halstead, npm audit | `make lint format-check complexity audit` |
 | `ci.yml` test (Node.js 22, 24) | mocha at 100% coverage, the example over stdio | `make test examples` |
 | `ci.yml` pack | The files npm would publish | `make pack` |
+| `ci.yml` man | npm installs the manual page, and man-db shows it without a warning | `make man` |
 | `codeql.yml` | CodeQL for JavaScript and for the workflows | (GitHub only) |
 | `docs-lint.yml` | markdownlint, the README template, codespell, REUSE, links | `scripts/readme-check.sh` and the tools named in the workflow |
 | `dco.yml` | `Signed-off-by:` on every commit | `git log --format=%B` |

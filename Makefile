@@ -9,7 +9,7 @@
 NPM ?= npm
 
 .PHONY: check install lint format format-check complexity test examples \
-  readme-check audit pack demo clean
+  readme-check audit pack man demo clean
 
 check: lint format-check complexity test examples readme-check
 
@@ -48,6 +48,11 @@ audit:
 # The tarball npm would publish, listed without writing it.
 pack:
 	$(NPM) pack --dry-run
+
+# Install the packed package into an empty folder and show its manual
+# page; it needs the npm registry and man-db.
+man:
+	./scripts/man-check.sh
 
 # Render .github/demo.gif with vhs (https://github.com/charmbracelet/vhs).
 demo:
