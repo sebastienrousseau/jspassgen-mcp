@@ -6,6 +6,29 @@ All notable changes to this project are recorded here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and versions
 advance in `0.0.1` steps in lockstep with the jspassgen suite.
 
+## [0.0.28] - 2026-12-31
+
+### Added
+
+- `--help` and `--version` (`-h`, `-V`): the program prints the answer
+  and ends with status 0. Before, it ignored them and waited for a client.
+  Other arguments are still ignored.
+- A manual page, `man jspassgen-mcp`, which npm installs with the package.
+  A test compares its options with `--help`, and its version with
+  `package.json`; `make man` installs the package into an empty folder
+  and fails if the page is missing or has a formatting warning.
+
+### Changed
+
+- `@modelcontextprotocol/sdk` moves to 1.32.3; fast-check moves to 5.0.1
+  and prettier to 3.10.3 (development tools), and codeql-action to 4.39.7.
+
+### Security
+
+- The minimatch override floor rises to 11.0.31, which fixes
+  GHSA-p9q2-3w37-w9wr, GHSA-49wm-jrhm-7jr8, GHSA-2mvf-44v5-7m6v,
+  GHSA-69rp-mmxg-f33g and GHSA-x3pc-7mcg-p4r2 in the development tools.
+
 ## [0.0.27] - 2026-12-13
 
 ### Changed
